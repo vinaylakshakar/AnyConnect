@@ -1,0 +1,14 @@
+
+
+#import "utilities.h"
+
+//-------------------------------------------------------------------------------------------------------------------------------------------------
+@interface ChatsCell : SWTableViewCell
+//-------------------------------------------------------------------------------------------------------------------------------------------------
+
+- (void)bindData:(DBRecent *)dbrecent;
+
+- (void)loadImage:(DBRecent *)dbrecent TableView:(UITableView *)tableView IndexPath:(NSIndexPath *)indexPath;
+
+@end
+

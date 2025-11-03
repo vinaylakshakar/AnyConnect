@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="14109" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES">
+    <device id="retina4_0" orientation="portrait">
+        <adaptation id="fullscreen"/>
+    </device>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14088"/>
+        <capability name="Constraints to layout margins" minToolsVersion="6.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Poppins-Regular.ttf">
+            <string>Poppins-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="GTaskView">
+            <connections>
+                <outlet property="btnAddTask" destination="nqB-hw-JYf" id="eW3-bi-onF"/>
+                <outlet property="btnEnd" destination="Sw5-T6-Kb7" id="Nlw-FC-Vj6"/>
+                <outlet property="btnStart" destination="yll-LJ-X21" id="AcC-Ju-0ob"/>
+                <outlet property="imgAttach" destination="H5L-rj-Pth" id="vhr-KZ-xkc"/>
+                <outlet property="lblMedia" destination="wZy-x0-6Aw" id="Am7-pA-gOd"/>
+                <outlet property="txtDate" destination="AFk-Xt-JI4" id="DP9-nX-gRi"/>
+                <outlet property="txtDescription" destination="8sF-0q-2Ge" id="5Qy-PB-Qzw"/>
+                <outlet property="txtTag" destination="Ogf-PQ-rz5" id="taQ-wM-w3Y"/>
+                <outlet property="txtTaskTitle" destination="hWY-Fm-hWe" id="Csz-Uu-8Iq"/>
+                <outlet property="txtTime" destination="gnr-4h-wiv" id="TBk-md-eXO"/>
+                <outlet property="view" destination="zPM-gM-IRv" id="RZi-zN-hoX"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="zPM-gM-IRv">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="568"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <subviews>
+                <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Enter Task Title" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="hWY-Fm-hWe" customClass="JVFloatLabeledTextField">
+                    <rect key="frame" x="13" y="54" width="291" height="40"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="40" id="Xmd-fg-KgT"/>
+                    </constraints>
+                    <color key="textColor" red="0.33333333333333331" green="0.33333333333333331" blue="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <fontDescription key="fontDescription" name="Poppins-Regular" family="Poppins" pointSize="16"/>
+                    <textInputTraits key="textInputTraits"/>
+                    <variation key="default">
+                        <mask key="constraints">
+                            <exclude reference="Xmd-fg-KgT"/>
+                        </mask>
+                    </variation>
+                    <variation key="heightClass=regular-widthClass=compact">
+                        <mask key="constraints">
+                            <include reference="Xmd-fg-KgT"/>
+                        </mask>
+                    </variation>
+                    <connections>
+                        <outlet property="delegate" destination="-1" id="Vn2-Ec-Vji"/>
+                    </connections>
+                </textField>
+                <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Enter Tag" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Ogf-PQ-rz5" customClass="JVFloatLabeledTextField">
+                    <rect key="frame" x="13" y="110" width="291" height="40"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="40" id="Wru-5a-oMI"/>
+                        <constraint firstAttribute="height" constant="40" id="uqa-kG-tZC"/>
+                    </constraints>
+                    <color key="textColor" red="0.33333333333333331" green="0.33333333333333331" blue="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <fontDescription key="fontDescription" name="Poppins-Regular" family="Poppins" pointSize="16"/>
+                    <textInputTraits key="textInputTraits"/>
+                    <variation key="default">
+                        <mask key="constraints">
+                            <exclude reference="uqa-kG-tZC"/>
+                        </mask>
+                    </variation>
+                    <variation key="heightClass=regular-widthClass=compact">
+                        <mask key="constraints">
+                            <include reference="uqa-kG-tZC"/>
+                        </mask>
+                    </variation>
+                    <connections>
+                        <outlet property="delegate" destination="-1" id="LFa-LE-0bg"/>
+                    </connections>
+                </textField>
+                <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="61A-NV-bpz">
+                    <rect key="frame" x="21" y="94" width="275" height="1"/>
+                    <color key="backgroundColor" red="0.8481095702" green="0.85859729480000002" blue="0.86693010069999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="1" id="7sy-RB-2tU"/>
+                        <constraint firstAttribute="height" constant="1" id="IPl-F3-aRL"/>
+                        <constraint firstAttribute="height" constant="1" id="aa2-Ju-ims"/>
+                    </constraints>
+                    <variation key="default">
+                        <mask key="constraints">
+                            <exclude reference="7sy-RB-2tU"/>
+                            <exclude reference="IPl-F3-aRL"/>
+                        </mask>
+                    </variation>
+                    <variation key="heightClass=regular-widthClass=compact">
+                        <mask key="constraints">
+                            <include reference="7sy-RB-2tU"/>
+                            <include reference="IPl-F3-aRL"/>
+                        </mask>
+                    </variation>
+                </imageView>
+                <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Ko4-El-UmI">
+                    <rect key="frame" x="13" y="150" width="291" height="1"/>
+                    <color key="backgroundColor" red="0.8481095702" green="0.85859729480000002" blue="0.86693010069999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="1" id="T74-5n-2Mc"/>
+                        <constraint firstAttribute="height" constant="1" id="hMQ-4d-qxC"/>
+                    </constraints>
+                    <variation key="default">
+                        <mask key="constraints">
+                            <exclude reference="T74-5n-2Mc"/>
+                        </mask>
+                    </variation>
+                    <variation key="heightClass=regular-widthClass=compact">
+                        <mask key="constraints">
+                            <include reference="T74-5n-2Mc"/>
+                        </mask>
+                    </variation>
+                </imageView>
+                <textField opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Set Date" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="AFk-Xt-JI4">
+                    <rect key="frame" x="13" y="165" width="291" height="40"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="40" id="48S-C4-Pzs"/>
+                    </constraints>
+                    <color key="textColor" red="0.33333333333333331" green="0.33333333333333331" blue="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <fontDescription key="fontDescription" name="HelveticaNeue" family="Helvetica Neue" pointSize="14"/>
+                    <textInputTraits key="textInputTraits"/>
+                    <variation key="default">
+                        <mask key="constraints">
+                            <exclude reference="48S-C4-Pzs"/>
+                        </mask>
+                    </variation>
+                    <variation key="heightClass=regular-widthClass=compact">
+                        <mask key="constraints">
+                            <include reference="48S-C4-Pzs"/>
+                        </mask>
+                    </variation>
+                </textField>
+                <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="0yr-Xn-giq">
+                    <rect key="frame" x="13" y="206" width="291" height="1"/>
+                    <color key="backgroundColor" red="0.8481095702" green="0.85859729480000002" blue="0.86693010069999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="1" id="2XH-k4-cZe"/>
+                        <constraint firstAttribute="height" constant="1" id="UUo-wE-w8K"/>
+                    </constraints>
+                    <variation key="default">
+                        <mask key="constraints">
+                            <exclude reference="UUo-wE-w8K"/>
+                        </mask>
+                    </variation>
+                    <variation key="heightClass=regular-widthClass=compact">
+                        <mask key="constraints">
+                            <include reference="UUo-wE-w8K"/>
+                        </mask>
+                    </variation>
+                </imageView>
+                <textField opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" placeholder="Set Time" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="gnr-4h-wiv">
+                    <rect key="frame" x="15" y="229" width="291" height="40"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="40" id="vCh-q5-Jlv"/>
+                        <constraint firstAttribute="height" constant="40" id="xQi-X8-xTU"/>
+                    </constraints>
+                    <color key="textColor" red="0.33333333333333331" green="0.33333333333333331" blue="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <fontDescription key="fontDescription" name="Poppins-Regular" family="Poppins" pointSize="15"/>
+                    <textInputTraits key="textInputTraits"/>
+                    <variation key="default">
+                        <mask key="constraints">
+                            <exclude reference="vCh-q5-Jlv"/>
+                        </mask>
+                    </variation>
+                    <variation key="heightClass=regular-widthClass=compact">
+                        <mask key="constraints">
+                            <include reference="vCh-q5-Jlv"/>
+                        </mask>
+                    </variation>
+                </textField>
+                <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="mkS-ql-8f9">
+                    <rect key="frame" x="16" y="269" width="291" height="1"/>
+                    <color key="backgroundColor" red="0.8481095702" green="0.85859729480000002" blue="0.86693010069999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="1" id="MRm-WP-rkb"/>
+                        <constraint firstAttribute="height" constant="1" id="tJZ-tm-czK"/>
+                    </constraints>
+                    <variation key="default">
+                        <mask key="constraints">
+                            <exclude reference="tJZ-tm-czK"/>
+                        </mask>
+                    </variation>
+                    <variation key="heightClass=regular-widthClass=compact">
+                        <mask key="constraints">
+                            <include reference="tJZ-tm-czK"/>
+                        </mask>
+                    </variation>
+                </imageView>
+                <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="26H-mD-rEC">
+                    <rect key="frame" x="14" y="404" width="291" height="1"/>
+                    <color key="backgroundColor" red="0.8481095702" green="0.85859729480000002" blue="0.86693010069999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="1" id="0kH-Zc-z8N"/>
+                        <constraint firstAttribute="height" constant="1" id="LVv-EG-VCM"/>
+                    </constraints>
+                    <variation key="default">
+                        <mask key="constraints">
+                            <exclude reference="0kH-Zc-z8N"/>
+                        </mask>
+                    </variation>
+                    <variation key="heightClass=regular-widthClass=compact">
+                        <mask key="constraints">
+                            <include reference="0kH-Zc-z8N"/>
+                        </mask>
+                    </variation>
+                </imageView>
+                <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" text="Enter Task Description" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="8sF-0q-2Ge">
+                    <rect key="frame" x="13" y="284" width="291" height="112"/>
+                    <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="112" id="SGa-vD-3lo"/>
+                    </constraints>
+                    <color key="textColor" red="0.33333333333333331" green="0.33333333333333331" blue="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <fontDescription key="fontDescription" name="Poppins-Regular" family="Poppins" pointSize="14"/>
+                    <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                    <connections>
+                        <outlet property="delegate" destination="-1" id="v38-1q-8w1"/>
+                    </connections>
+                </textView>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="nqB-hw-JYf">
+                    <rect key="frame" x="0.0" y="522" width="320" height="45"/>
+                    <color key="backgroundColor" red="0.95686274510000002" green="0.96078431369999995" blue="0.96078431369999995" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="45" id="giu-Xn-qvR"/>
+                    </constraints>
+                    <state key="normal" title="Add Task">
+                        <color key="titleColor" red="0.0" green="0.50196078430000002" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    </state>
+                    <connections>
+                        <action selector="SubmitTask:" destination="-1" eventType="touchUpInside" id="Bsn-kL-YqI"/>
+                    </connections>
+                </button>
+                <button opaque="NO" tag="10" contentMode="scaleToFill" contentHorizontalAlignment="right" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Sw5-T6-Kb7">
+                    <rect key="frame" x="13" y="231" width="292" height="30"/>
+                    <constraints>
+                        <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="30" id="BtS-lu-ApP"/>
+                        <constraint firstAttribute="height" constant="30" id="v2g-g7-sRB"/>
+                        <constraint firstAttribute="height" constant="30" id="vwU-dS-mDP"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="Poppins-Regular" family="Poppins" pointSize="16"/>
+                    <state key="normal" title="  " image="time_icon01.png"/>
+                    <variation key="default">
+                        <mask key="constraints">
+                            <exclude reference="BtS-lu-ApP"/>
+                            <exclude reference="vwU-dS-mDP"/>
+                        </mask>
+                    </variation>
+                    <connections>
+                        <action selector="btnStartDateTapped:" destination="-1" eventType="touchUpInside" id="aEK-Qp-Lge"/>
+                    </connections>
+                </button>
+                <button opaque="NO" tag="11" contentMode="scaleToFill" contentHorizontalAlignment="right" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="yll-LJ-X21">
+                    <rect key="frame" x="16" y="166" width="288" height="40"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="40" id="dCZ-4B-MO6"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="Poppins-Regular" family="Poppins" pointSize="16"/>
+                    <state key="normal" title="  " image="calendar_icon.png"/>
+                    <connections>
+                        <action selector="btnStartDateTapped:" destination="-1" eventType="touchUpInside" id="Vkx-gV-M70"/>
+                    </connections>
+                </button>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Add Task Media( if any )" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wZy-x0-6Aw">
+                    <rect key="frame" x="17" y="426" width="175" height="23"/>
+                    <constraints>
+                        <constraint firstAttribute="width" constant="175" id="GfT-cO-Can"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="Poppins-Regular" family="Poppins" pointSize="14"/>
+                    <color key="textColor" white="0.33333333333333331" alpha="1" colorSpace="calibratedWhite"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="H5L-rj-Pth">
+                    <rect key="frame" x="243" y="410" width="65" height="65"/>
+                    <constraints>
+                        <constraint firstAttribute="width" constant="65" id="mun-9f-6JG"/>
+                        <constraint firstAttribute="height" constant="65" id="o6I-H9-jOb"/>
+                    </constraints>
+                    <state key="normal" image="attachment_icon01.png"/>
+                    <connections>
+                        <action selector="imageBtn:" destination="-1" eventType="touchUpInside" id="eEq-e3-SQQ"/>
+                    </connections>
+                </button>
+            </subviews>
+            <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+            <constraints>
+                <constraint firstItem="Ogf-PQ-rz5" firstAttribute="top" secondItem="61A-NV-bpz" secondAttribute="bottom" constant="15" id="0pY-e1-6SL"/>
+                <constraint firstItem="8sF-0q-2Ge" firstAttribute="top" secondItem="gnr-4h-wiv" secondAttribute="bottom" constant="15" id="1Kv-qA-KY0"/>
+                <constraint firstItem="8sF-0q-2Ge" firstAttribute="trailing" secondItem="0yr-Xn-giq" secondAttribute="trailing" id="4r5-Ox-jia"/>
+                <constraint firstItem="gnr-4h-wiv" firstAttribute="top" secondItem="AFk-Xt-JI4" secondAttribute="bottom" constant="24" id="63g-lg-sTN"/>
+                <constraint firstItem="8sF-0q-2Ge" firstAttribute="leading" secondItem="gnr-4h-wiv" secondAttribute="leading" constant="-2" id="8I7-YJ-Uft"/>
+                <constraint firstAttribute="trailing" secondItem="yll-LJ-X21" secondAttribute="trailing" constant="16" id="8oj-9q-3lg"/>
+                <constraint firstItem="61A-NV-bpz" firstAttribute="top" secondItem="hWY-Fm-hWe" secondAttribute="bottom" id="A1h-Ew-qwA"/>
+                <constraint firstItem="H5L-rj-Pth" firstAttribute="top" secondItem="26H-mD-rEC" secondAttribute="bottom" constant="5" id="DXI-om-sBt"/>
+                <constraint firstItem="26H-mD-rEC" firstAttribute="top" secondItem="8sF-0q-2Ge" secondAttribute="bottom" constant="8" id="F5L-AQ-qnV"/>
+                <constraint firstItem="AFk-Xt-JI4" firstAttribute="width" secondItem="Ogf-PQ-rz5" secondAttribute="width" id="HYt-XY-QMP"/>
+                <constraint firstAttribute="trailingMargin" secondItem="Ko4-El-UmI" secondAttribute="trailing" constant="8" id="Hgb-Su-7k4"/>
+                <constraint firstItem="Ko4-El-UmI" firstAttribute="leading" secondItem="zPM-gM-IRv" secondAttribute="leading" constant="13" id="LXS-LB-TOe"/>
+                <constraint firstItem="nqB-hw-JYf" firstAttribute="leading" secondItem="zPM-gM-IRv" secondAttribute="leading" id="M8J-RO-PU0"/>
+                <constraint firstItem="0yr-Xn-giq" firstAttribute="top" secondItem="yll-LJ-X21" secondAttribute="bottom" id="MDE-wM-Z46"/>
+                <constraint firstAttribute="trailingMargin" secondItem="61A-NV-bpz" secondAttribute="trailing" constant="8" id="Mex-Lg-hk7"/>
+                <constraint firstItem="AFk-Xt-JI4" firstAttribute="top" secondItem="Ogf-PQ-rz5" secondAttribute="bottom" constant="15" id="Oqi-bz-igY"/>
+                <constraint firstItem="61A-NV-bpz" firstAttribute="leading" secondItem="zPM-gM-IRv" secondAttribute="leadingMargin" constant="5" id="Ow9-6z-ZQX"/>
+                <constraint firstAttribute="trailing" secondItem="Ko4-El-UmI" secondAttribute="trailing" constant="16" id="PC1-Gd-E1g"/>
+                <constraint firstItem="hWY-Fm-hWe" firstAttribute="leading" secondItem="zPM-gM-IRv" secondAttribute="leading" constant="13" id="Pyq-o6-tgy"/>
+                <constraint firstAttribute="bottom" secondItem="nqB-hw-JYf" secondAttribute="bottom" constant="1" id="QvD-rx-Ppl"/>
+                <constraint firstItem="Sw5-T6-Kb7" firstAttribute="leading" secondItem="zPM-gM-IRv" secondAttribute="leading" constant="13" id="RKl-IS-Act"/>
+                <constraint firstItem="Ogf-PQ-rz5" firstAttribute="leading" secondItem="hWY-Fm-hWe" secondAttribute="leading" id="TJ2-YT-RRY"/>
+                <constraint firstAttribute="trailing" secondItem="H5L-rj-Pth" secondAttribute="trailing" constant="12" id="VH5-on-NqI"/>
+                <constraint firstItem="mkS-ql-8f9" firstAttribute="top" secondItem="gnr-4h-wiv" secondAttribute="bottom" id="Vpm-HI-Bsy"/>
+                <constraint firstAttribute="trailing" secondItem="hWY-Fm-hWe" secondAttribute="trailing" constant="16" id="WNo-x7-SMq"/>
+                <constraint firstItem="gnr-4h-wiv" firstAttribute="width" secondItem="AFk-Xt-JI4" secondAttribute="width" id="WXm-bL-sXf"/>
+                <constraint firstItem="Ko4-El-UmI" firstAttribute="top" secondItem="Ogf-PQ-rz5" secondAttribute="bottom" id="XNa-y8-7t8"/>
+                <constraint firstItem="hWY-Fm-hWe" firstAttribute="top" secondItem="zPM-gM-IRv" secondAttribute="topMargin" constant="34" id="Zzb-mo-LaM"/>
+                <constraint firstItem="Ogf-PQ-rz5" firstAttribute="width" secondItem="hWY-Fm-hWe" secondAttribute="width" id="a3n-Ix-X88"/>
+                <constraint firstItem="26H-mD-rEC" firstAttribute="leading" secondItem="8sF-0q-2Ge" secondAttribute="leading" constant="1" id="aHw-JX-sNR"/>
+                <constraint firstItem="mkS-ql-8f9" firstAttribute="top" secondItem="Sw5-T6-Kb7" secondAttribute="bottom" constant="8" id="ajj-LO-Wvx"/>
+                <constraint firstItem="Ko4-El-UmI" firstAttribute="leading" secondItem="zPM-gM-IRv" secondAttribute="leadingMargin" constant="5" id="boh-Go-v9K"/>
+                <constraint firstItem="0yr-Xn-giq" firstAttribute="leading" secondItem="zPM-gM-IRv" secondAttribute="leading" constant="13" id="fCW-UH-xG3"/>
+                <constraint firstItem="mkS-ql-8f9" firstAttribute="leading" secondItem="zPM-gM-IRv" secondAttribute="leading" constant="16" id="hH2-Ln-pYc"/>
+                <constraint firstAttribute="trailing" secondItem="0yr-Xn-giq" secondAttribute="trailing" constant="16" id="jci-ne-3Ed"/>
+                <constraint firstItem="gnr-4h-wiv" firstAttribute="leading" secondItem="AFk-Xt-JI4" secondAttribute="leading" constant="2" id="k8T-BX-yR8"/>
+                <constraint firstItem="yll-LJ-X21" firstAttribute="leading" secondItem="zPM-gM-IRv" secondAttribute="leading" constant="16" id="kZ4-1x-khA"/>
+                <constraint firstAttribute="trailing" secondItem="mkS-ql-8f9" secondAttribute="trailing" constant="13" id="nV0-1H-wHl"/>
+                <constraint firstItem="wZy-x0-6Aw" firstAttribute="leading" secondItem="zPM-gM-IRv" secondAttribute="leading" constant="17" id="pgN-Pt-i2T"/>
+                <constraint firstItem="26H-mD-rEC" firstAttribute="centerX" secondItem="zPM-gM-IRv" secondAttribute="centerX" id="rEG-Ic-Dy2"/>
+                <constraint firstItem="wZy-x0-6Aw" firstAttribute="top" secondItem="26H-mD-rEC" secondAttribute="bottom" constant="21" id="tg6-xq-qkP"/>
+                <constraint firstAttribute="trailing" secondItem="Sw5-T6-Kb7" secondAttribute="trailing" constant="15" id="unc-yt-dFY"/>
+                <constraint firstItem="yll-LJ-X21" firstAttribute="top" secondItem="Ko4-El-UmI" secondAttribute="bottom" constant="15" id="veC-2d-RIU"/>
+                <constraint firstAttribute="trailing" secondItem="nqB-hw-JYf" secondAttribute="trailing" id="yTj-rp-C5A"/>
+                <constraint firstItem="AFk-Xt-JI4" firstAttribute="leading" secondItem="Ogf-PQ-rz5" secondAttribute="leading" id="zq7-YO-FYe"/>
+            </constraints>
+            <point key="canvasLocation" x="-71" y="58"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="attachment_icon01.png" width="17" height="17"/>
+        <image name="calendar_icon.png" width="19" height="18"/>
+        <image name="time_icon01.png" width="19" height="19"/>
+    </resources>
+</document>
